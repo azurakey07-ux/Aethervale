@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &420723363202418309
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 816776485871106052}
+  m_Layer: 0
+  m_Name: BG3_PBR_ModelPivot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &816776485871106052
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420723363202418309}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6052761472116062385}
+  m_Father: {fileID: 7583452269492879720}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &8944278647572386985
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7583452269492879720}
+  - component: {fileID: 8732329646745843868}
+  - component: {fileID: 4103608656178261923}
+  - component: {fileID: 4226835161051398910}
+  - component: {fileID: 6035806385598154197}
+  m_Layer: 0
+  m_Name: V2_Townhouse
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7583452269492879720
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8944278647572386985}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 816776485871106052}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8732329646745843868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8944278647572386985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45411e5552a7b6344af1ce939efe9d21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Aethervale.Grid.PlaceableObject
+  objectId: bld_townhouse
+  displayName: Merchant Townhouse
+  size: {x: 2, y: 2}
+  canRotate: 1
+  validPreviewMaterial: {fileID: 0}
+  invalidPreviewMaterial: {fileID: 0}
+  validPreviewColor: {r: 0.25, g: 0.95, b: 0.45, a: 0.75}
+  invalidPreviewColor: {r: 0.95, g: 0.25, b: 0.25, a: 0.75}
+--- !u!65 &4103608656178261923
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8944278647572386985}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 5.64, y: 5.76, z: 5.64}
+  m_Center: {x: 0, y: 2.88, z: 0}
+--- !u!114 &4226835161051398910
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8944278647572386985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14b99f5d7e9cc274bbb68a027278c09b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Aethervale.Grid.SlopeAdaptiveFoundation
+  stoneMasonryMaterial: {fileID: 2100000, guid: 2aeddebf21758d1498e2fda13fb9bdc0, type: 2}
+  embedMargin: 0.42
+--- !u!205 &6035806385598154197
+LODGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8944278647572386985}
+  serializedVersion: 3
+  m_LocalReferencePoint: {x: 0, y: 3.8833373, z: 0}
+  m_Size: 7.9266744
+  m_FadeMode: 0
+  m_AnimateCrossFading: 0
+  m_LastLODIsBillboard: 0
+  m_LODs:
+  - screenRelativeHeight: 0.06
+    fadeTransitionWidth: 0
+    renderers:
+    - renderer: {fileID: 1327479645652077001}
+  - screenRelativeHeight: 0.015
+    fadeTransitionWidth: 0
+    renderers:
+    - renderer: {fileID: 1327479645652077001}
+  m_Enabled: 1
+  m_GlobalIlluminationLOD: 0
+--- !u!1001 &5026607793145278571
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 816776485871106052}
+    m_Modifications:
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3.9905245
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3.9905245
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3.9905245
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.0034657677
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.9052413
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.03507487
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6203587443718983723, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+      propertyPath: m_Name
+      value: bg3_merchant_townhouse
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 3150474306388093854, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+--- !u!23 &1327479645652077001 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6318056130644097442, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+  m_PrefabInstance: {fileID: 5026607793145278571}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6052761472116062385 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1602616652309432538, guid: 2c6d67ba511f5da4bad16f7ab7e40f36, type: 3}
+  m_PrefabInstance: {fileID: 5026607793145278571}
+  m_PrefabAsset: {fileID: 0}

@@ -1,0 +1,138 @@
+[
+  {
+    "name": "bg3_guild_tavern",
+    "src_image": "C:\\Users\\Ibnu\\.gemini\\antigravity\\brain\\e397f3f2-c1ff-4eda-aa02-cdd4cb4ef037\\bg3_guild_tavern_ref_1796370476191.jpg",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_guild_tavern_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_guild_tavern.glb",
+    "seed": 401,
+    "inner_size": 840
+  },
+  {
+    "name": "bg3_windmill_tower",
+    "src_image": "C:\\Users\\Ibnu\\.gemini\\antigravity\\brain\\e397f3f2-c1ff-4eda-aa02-cdd4cb4ef037\\bg3_windmill_tower_ref_1796370523472.jpg",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_windmill_tower_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_windmill_tower.glb",
+    "seed": 402,
+    "inner_size": 840
+  },
+  {
+    "name": "bg3_grand_barn",
+    "src_image": "C:\\Users\\Ibnu\\.gemini\\antigravity\\brain\\e397f3f2-c1ff-4eda-aa02-cdd4cb4ef037\\bg3_grand_barn_ref_1796370517984.jpg",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_grand_barn_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_grand_barn.glb",
+    "seed": 403,
+    "inner_size": 840
+  },
+  {
+    "name": "bg3_merchant_townhouse",
+    "src_image": "C:\\Users\\Ibnu\\.gemini\\antigravity\\brain\\e397f3f2-c1ff-4eda-aa02-cdd4cb4ef037\\bg3_merchant_townhouse_ref_1796370519318.jpg",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_merchant_townhouse_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_merchant_townhouse.glb",
+    "seed": 404,
+    "inner_size": 840
+  },
+  {
+    "name": "bg3_garrison_barracks",
+    "src_image": "C:\\Users\\Ibnu\\.gemini\\antigravity\\brain\\e397f3f2-c1ff-4eda-aa02-cdd4cb4ef037\\bg3_garrison_barracks_ref_1796370521550.jpg",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_garrison_barracks_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_garrison_barracks.glb",
+    "seed": 405,
+    "inner_size": 840
+  },
+  {
+    "name": "bg3_market_stall",
+    "src_image": "C:\\Users\\Ibnu\\.gemini\\antigravity\\brain\\e397f3f2-c1ff-4eda-aa02-cdd4cb4ef037\\bg3_market_stall_ref_1796370522028.jpg",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_market_stall_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_market_stall.glb",
+    "seed": 406,
+    "inner_size": 840
+  },
+  {
+    "name": "bg3_citadel_keep",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_citadel_keep_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_citadel_keep_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_citadel_keep.glb",
+    "seed": 407,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_blacksmith_forge",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_blacksmith_forge_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_blacksmith_forge_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_blacksmith_forge.glb",
+    "seed": 408,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_watchtower_v2",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_watchtower_v2_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_watchtower_v2_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_watchtower_v2.glb",
+    "seed": 409,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_mine_quarry",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_mine_quarry_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_mine_quarry_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Buildings\\bg3_mine_quarry.glb",
+    "seed": 410,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_creature_gryphon",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_gryphon_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_gryphon_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_gryphon.glb",
+    "seed": 501,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_creature_stag",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_stag_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_stag_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_stag.glb",
+    "seed": 502,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_creature_wolf",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_wolf_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_wolf_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_wolf.glb",
+    "seed": 503,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_creature_sheep",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_sheep_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_sheep_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_sheep.glb",
+    "seed": 504,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_creature_cow",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_cow_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_cow_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_cow.glb",
+    "seed": 505,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_creature_tortoise",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_tortoise_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_tortoise_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_tortoise.glb",
+    "seed": 506,
+    "inner_size": 860
+  },
+  {
+    "name": "bg3_creature_horse",
+    "src_image": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_horse_raw.png",
+    "ref_png": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_horse_ref.png",
+    "out_glb": "c:\\Users\\Ibnu\\Videos\\coba coba\\My project\\Assets\\Art\\AethervaleV2\\Creatures\\bg3_creature_horse.glb",
+    "seed": 507,
+    "inner_size": 860
+  }
+]

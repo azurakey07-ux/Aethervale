@@ -1,0 +1,1592 @@
+{
+  "schemaVersion": "1.0.0",
+  "gameTitle": "Aethervale: Realm & Harvest",
+  "starterConfig": {
+    "startingCoins": 200,
+    "startingGems": 20,
+    "startingCitadelLevel": 1,
+    "startingSiloCapacity": 120,
+    "startingBarnCapacity": 160,
+    "startingPlots": 4,
+    "marketRotationSeconds": 14400,
+    "ambushCargoLossRatio": 0.35,
+    "woundedRecoverySeconds": 180,
+    "starterItems": [
+      {
+        "itemId": "item_sunwheat",
+        "quantity": 6
+      },
+      {
+        "itemId": "item_glowberry",
+        "quantity": 4
+      },
+      {
+        "itemId": "item_iron_ore",
+        "quantity": 6
+      },
+      {
+        "itemId": "item_skywood_timber",
+        "quantity": 4
+      }
+    ],
+    "starterUnits": [
+      {
+        "unitId": "unit_vanguard",
+        "quantity": 2
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "item_sunwheat",
+      "name": "Sunwheat",
+      "category": "Crop",
+      "storageType": "Silo",
+      "basePrice": 5,
+      "xpOnCollect": 2,
+      "unlockCitadelLevel": 1,
+      "description": "Gandum magis berenergi surya; bahan pokok roti mana dan pakan gryphon."
+    },
+    {
+      "id": "item_glowberry",
+      "name": "Glowberry",
+      "category": "Crop",
+      "storageType": "Silo",
+      "basePrice": 12,
+      "xpOnCollect": 5,
+      "unlockCitadelLevel": 1,
+      "description": "Buah beri bercahaya penghasil nektar mana ringan untuk ramuan dan flux tempa."
+    },
+    {
+      "id": "item_starleaf",
+      "name": "Starleaf",
+      "category": "Crop",
+      "storageType": "Silo",
+      "basePrice": 24,
+      "xpOnCollect": 10,
+      "unlockCitadelLevel": 2,
+      "description": "Daun herbal perak penyerap cahaya bintang untuk salep penyembuh dan tali busur aether."
+    },
+    {
+      "id": "item_emberroot",
+      "name": "Emberroot",
+      "category": "Crop",
+      "storageType": "Silo",
+      "basePrice": 40,
+      "xpOnCollect": 16,
+      "unlockCitadelLevel": 2,
+      "description": "Akar berbara panas yang dicari alkemis senjata api dan pedagang wilayah es."
+    },
+    {
+      "id": "item_aetherbloom",
+      "name": "Aetherbloom",
+      "category": "Crop",
+      "storageType": "Silo",
+      "basePrice": 75,
+      "xpOnCollect": 28,
+      "unlockCitadelLevel": 3,
+      "description": "Bunga kristal bermuatan energi astral murni untuk eliksir dan tongkat sihir tingkat tinggi."
+    },
+    {
+      "id": "item_gryphon_egg",
+      "name": "Gryphon Egg",
+      "category": "AnimalProduct",
+      "storageType": "Barn",
+      "basePrice": 28,
+      "xpOnCollect": 12,
+      "unlockCitadelLevel": 1,
+      "description": "Telur bernutrisi tinggi dari Feather-Gryphon; bahan utama ransum tempur."
+    },
+    {
+      "id": "item_moonmilk",
+      "name": "Moonmilk",
+      "category": "AnimalProduct",
+      "storageType": "Barn",
+      "basePrice": 58,
+      "xpOnCollect": 22,
+      "unlockCitadelLevel": 2,
+      "description": "Susu berkilau perak dari Mooncalf; bahan hidangan bangsawan dan salep pemulih."
+    },
+    {
+      "id": "item_mana_bread",
+      "name": "Mana Bread",
+      "category": "ProcessedFood",
+      "storageType": "Barn",
+      "basePrice": 25,
+      "xpOnCollect": 8,
+      "unlockCitadelLevel": 1,
+      "description": "Roti hangat beraroma surya; komoditas dagang cepat dan bahan hidangan lanjutan."
+    },
+    {
+      "id": "item_combat_ration",
+      "name": "Combat Ration",
+      "category": "MilitarySupply",
+      "storageType": "Barn",
+      "basePrice": 75,
+      "xpOnCollect": 20,
+      "unlockCitadelLevel": 1,
+      "description": "Paket ransum tahan lama untuk perbekalan Vanguard dan Arcane Archer."
+    },
+    {
+      "id": "item_mooncheese_feast",
+      "name": "Mooncheese Feast",
+      "category": "ProcessedFood",
+      "storageType": "Barn",
+      "basePrice": 185,
+      "xpOnCollect": 42,
+      "unlockCitadelLevel": 2,
+      "description": "Hidangan keju bulan kelas atas; syarat logistik Battlemage dan ekspor mewah."
+    },
+    {
+      "id": "item_mana_potion",
+      "name": "Mana Potion",
+      "category": "Potion",
+      "storageType": "Barn",
+      "basePrice": 60,
+      "xpOnCollect": 15,
+      "unlockCitadelLevel": 1,
+      "description": "Ramuan pemulih energi sihir untuk Arcane Archer dan ekspor ke dunia tandus."
+    },
+    {
+      "id": "item_starlight_salve",
+      "name": "Starlight Salve",
+      "category": "Potion",
+      "storageType": "Barn",
+      "basePrice": 160,
+      "xpOnCollect": 34,
+      "unlockCitadelLevel": 2,
+      "description": "Salep penyembuh luka cepat untuk memulihkan pasukan pengawal dan ekspor ke Sylvanis."
+    },
+    {
+      "id": "item_arcane_elixir",
+      "name": "Arcane Elixir",
+      "category": "Potion",
+      "storageType": "Barn",
+      "basePrice": 410,
+      "xpOnCollect": 75,
+      "unlockCitadelLevel": 3,
+      "description": "Eliksir murni berkonsentrasi tinggi untuk melatih Battlemage dan ekspor premium."
+    },
+    {
+      "id": "item_runic_blade",
+      "name": "Runic Blade",
+      "category": "Weapon",
+      "storageType": "Barn",
+      "basePrice": 105,
+      "xpOnCollect": 24,
+      "unlockCitadelLevel": 1,
+      "description": "Pedang besi berukir rune pelindung; persenjataan standar Vanguard."
+    },
+    {
+      "id": "item_aether_bow",
+      "name": "Aether Bow",
+      "category": "Weapon",
+      "storageType": "Barn",
+      "basePrice": 225,
+      "xpOnCollect": 45,
+      "unlockCitadelLevel": 2,
+      "description": "Busur kayu langit dengan tali serat starleaf; persenjataan utama Arcane Archer."
+    },
+    {
+      "id": "item_ember_staff",
+      "name": "Ember Staff",
+      "category": "Weapon",
+      "storageType": "Barn",
+      "basePrice": 480,
+      "xpOnCollect": 88,
+      "unlockCitadelLevel": 3,
+      "description": "Tongkat tempur baja bara berinti aether; senjata utama Battlemage."
+    },
+    {
+      "id": "item_iron_ore",
+      "name": "Iron Ore",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 20,
+      "xpOnCollect": 5,
+      "unlockCitadelLevel": 1,
+      "description": "Bijih besi mentah dari ekspedisi tambang atau impor Pyrelia; bahan Runic Blade dan upgrade."
+    },
+    {
+      "id": "item_skywood_timber",
+      "name": "Skywood Timber",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 35,
+      "xpOnCollect": 8,
+      "unlockCitadelLevel": 1,
+      "description": "Kayu ringan super kuat dari ekspedisi atau impor Sylvanis; bahan Aether Bow, Cottage, dan upgrade."
+    },
+    {
+      "id": "item_frost_crystal",
+      "name": "Frost Crystal",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 65,
+      "xpOnCollect": 15,
+      "unlockCitadelLevel": 2,
+      "description": "Kristal es pengunci energi dari ekspedisi atau impor Frostheim; syarat upgrade Citadel Lv 3+."
+    },
+    {
+      "id": "item_ember_steel",
+      "name": "Ember Steel",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 80,
+      "xpOnCollect": 18,
+      "unlockCitadelLevel": 3,
+      "description": "Baja tempa vulkanik impor Pyrelia dan Cinder Vault; bahan Ember Staff dan Citadel Lv 4+."
+    },
+    {
+      "id": "item_astral_deed",
+      "name": "Astral Boundary Deed",
+      "category": "ExpansionMaterial",
+      "storageType": "Barn",
+      "basePrice": 150,
+      "xpOnCollect": 25,
+      "unlockCitadelLevel": 2,
+      "description": "Piagam wilayah antar dimensi untuk membuka zona ekspansi lahan terkunci."
+    },
+    {
+      "id": "item_copper_ore",
+      "name": "Copper Ore",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 14,
+      "xpOnCollect": 4,
+      "unlockCitadelLevel": 1,
+      "description": "Bijih tembaga kemerahan dari Gua Tambang; bahan dasar pedang & perisai tembaga."
+    },
+    {
+      "id": "item_silver_ore",
+      "name": "Silver Ore",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 38,
+      "xpOnCollect": 10,
+      "unlockCitadelLevel": 1,
+      "description": "Bijih perak murni berkilau dari urat batu dalam; bahan tombak & zirah ksatria perak."
+    },
+    {
+      "id": "item_gold_ore",
+      "name": "Gold Ore",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 68,
+      "xpOnCollect": 18,
+      "unlockCitadelLevel": 1,
+      "description": "Bongkahan bijih emas kerajaan; bahan pedang agung & zirah paladin berlapis emas."
+    },
+    {
+      "id": "item_mythril_ore",
+      "name": "Mythril Crystal",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 115,
+      "xpOnCollect": 30,
+      "unlockCitadelLevel": 1,
+      "description": "Kristal logam mythril biru-ungu langka di jantung gua dalam; bahan senjata & armor legendaris."
+    },
+    {
+      "id": "item_copper_sword",
+      "name": "Copper Shortsword",
+      "category": "Weapon",
+      "storageType": "Barn",
+      "basePrice": 55,
+      "xpOnCollect": 14,
+      "unlockCitadelLevel": 1,
+      "description": "Pedang pendek tembaga hasil tempaan awal (+8 Power Garnisun saat dipasang)."
+    },
+    {
+      "id": "item_silver_lance",
+      "name": "Silver Knight Lance",
+      "category": "Weapon",
+      "storageType": "Barn",
+      "basePrice": 145,
+      "xpOnCollect": 32,
+      "unlockCitadelLevel": 1,
+      "description": "Tombak perak seimbang untuk ksatria (+28 Power Garnisun saat dipasang)."
+    },
+    {
+      "id": "item_gold_greatsword",
+      "name": "Golden Royal Greatsword",
+      "category": "Weapon",
+      "storageType": "Barn",
+      "basePrice": 250,
+      "xpOnCollect": 52,
+      "unlockCitadelLevel": 1,
+      "description": "Pedang dua tangan berukir emas kerajaan (+45 Power Garnisun saat dipasang)."
+    },
+    {
+      "id": "item_mythril_warblade",
+      "name": "Mythril Astral Warblade",
+      "category": "Weapon",
+      "storageType": "Barn",
+      "basePrice": 440,
+      "xpOnCollect": 90,
+      "unlockCitadelLevel": 1,
+      "description": "Pedang kristal mythril legendaris berpendar biru (+75 Power Garnisun saat dipasang)."
+    },
+    {
+      "id": "item_copper_armor",
+      "name": "Copper Buckler & Helm",
+      "category": "Armor",
+      "storageType": "Barn",
+      "basePrice": 60,
+      "xpOnCollect": 15,
+      "unlockCitadelLevel": 1,
+      "description": "Helm & perisai tembaga ringan (+10 Pertahanan Garnisun)."
+    },
+    {
+      "id": "item_iron_chainmail",
+      "name": "Iron Chainmail Hauberk",
+      "category": "Armor",
+      "storageType": "Barn",
+      "basePrice": 115,
+      "xpOnCollect": 26,
+      "unlockCitadelLevel": 1,
+      "description": "Baju rantai besi tempa kokoh untuk barisan depan (+22 Pertahanan Garnisun)."
+    },
+    {
+      "id": "item_silver_cuirass",
+      "name": "Silver Templar Cuirass",
+      "category": "Armor",
+      "storageType": "Barn",
+      "basePrice": 180,
+      "xpOnCollect": 40,
+      "unlockCitadelLevel": 1,
+      "description": "Zirah dada perak pelindung serangan sihir (+36 Pertahanan Garnisun)."
+    },
+    {
+      "id": "item_gold_plate",
+      "name": "Golden Paladin Plate",
+      "category": "Armor",
+      "storageType": "Barn",
+      "basePrice": 290,
+      "xpOnCollect": 62,
+      "unlockCitadelLevel": 1,
+      "description": "Zirah pelat penuh berlapis emas bangsawan (+55 Pertahanan Garnisun)."
+    },
+    {
+      "id": "item_mythril_aegis",
+      "name": "Mythril Dragonscale Aegis",
+      "category": "Armor",
+      "storageType": "Barn",
+      "basePrice": 490,
+      "xpOnCollect": 105,
+      "unlockCitadelLevel": 1,
+      "description": "Zirah penuh kristal mythril tak tertembus (+88 Pertahanan Garnisun)."
+    },
+    {
+      "id": "item_royal_bread",
+      "name": "Roti Kerajaan",
+      "category": "ProcessedFood",
+      "storageType": "Barn",
+      "basePrice": 36,
+      "xpOnCollect": 12,
+      "unlockCitadelLevel": 1,
+      "description": "Roti keemasan segar olahan kincir air & tungku bata kanal."
+    },
+    {
+      "id": "item_spiced_bread",
+      "name": "Spiced Bread",
+      "category": "ProcessedFood",
+      "storageType": "Barn",
+      "basePrice": 58,
+      "xpOnCollect": 18,
+      "unlockCitadelLevel": 1,
+      "description": "Roti rempah madu bernilai jual tinggi (terbuka setelah Misi Panen Kanal Berteras)."
+    },
+    {
+      "id": "item_moon_essence",
+      "name": "Embun Bulan",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 42,
+      "xpOnCollect": 14,
+      "unlockCitadelLevel": 1,
+      "description": "Tetesan cahaya lembut yang terpancar dari Mooncalf, Sylvan Spirit-Stag, atau riset Starleaf."
+    },
+    {
+      "id": "item_vitality_elixir",
+      "name": "Vitality Elixir",
+      "category": "Potion",
+      "storageType": "Barn",
+      "basePrice": 85,
+      "xpOnCollect": 24,
+      "unlockCitadelLevel": 1,
+      "description": "Ramuan vitalitas alkimia untuk menjaga kebugaran & kecepatan kerja warga."
+    },
+    {
+      "id": "item_beast_feed",
+      "name": "Pakan Makhluk Fantasi",
+      "category": "ProcessedFood",
+      "storageType": "Barn",
+      "basePrice": 48,
+      "xpOnCollect": 16,
+      "unlockCitadelLevel": 1,
+      "description": "Pakan khusus berenergi mana untuk menarik Feather-Gryphon & Runic Tortoise."
+    },
+    {
+      "id": "item_gryphon_feather",
+      "name": "Gryphon Feather",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 95,
+      "xpOnCollect": 26,
+      "unlockCitadelLevel": 1,
+      "description": "Bulu emas langka Feather-Gryphon dari Aether Beast Sanctuary."
+    },
+    {
+      "id": "item_runic_moss",
+      "name": "Runic Moss",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 90,
+      "xpOnCollect": 25,
+      "unlockCitadelLevel": 1,
+      "description": "Lumut berpendar dari tempurung Runic Mossback Tortoise untuk tempaan tingkat tinggi."
+    },
+    {
+      "id": "item_runic_key",
+      "name": "Runic Key",
+      "category": "Material",
+      "storageType": "Barn",
+      "basePrice": 350,
+      "xpOnCollect": 120,
+      "unlockCitadelLevel": 1,
+      "description": "Kunci rune agung hasil gabungan 5 bijih tambang & bahan makhluk fantasi untuk membuka Gerbang Reruntuhan."
+    }
+  ],
+  "crops": [
+    {
+      "id": "crop_sunwheat",
+      "name": "Sunwheat",
+      "harvestItemId": "item_sunwheat",
+      "seedCostCoins": 2,
+      "growTimeSeconds": 30,
+      "harvestYield": 2,
+      "xpReward": 2,
+      "unlockCitadelLevel": 1
+    },
+    {
+      "id": "crop_glowberry",
+      "name": "Glowberry",
+      "harvestItemId": "item_glowberry",
+      "seedCostCoins": 5,
+      "growTimeSeconds": 90,
+      "harvestYield": 2,
+      "xpReward": 5,
+      "unlockCitadelLevel": 1
+    },
+    {
+      "id": "crop_starleaf",
+      "name": "Starleaf",
+      "harvestItemId": "item_starleaf",
+      "seedCostCoins": 10,
+      "growTimeSeconds": 240,
+      "harvestYield": 2,
+      "xpReward": 10,
+      "unlockCitadelLevel": 2
+    },
+    {
+      "id": "crop_emberroot",
+      "name": "Emberroot",
+      "harvestItemId": "item_emberroot",
+      "seedCostCoins": 18,
+      "growTimeSeconds": 480,
+      "harvestYield": 2,
+      "xpReward": 16,
+      "unlockCitadelLevel": 2
+    },
+    {
+      "id": "crop_aetherbloom",
+      "name": "Aetherbloom",
+      "harvestItemId": "item_aetherbloom",
+      "seedCostCoins": 35,
+      "growTimeSeconds": 900,
+      "harvestYield": 2,
+      "xpReward": 28,
+      "unlockCitadelLevel": 3
+    }
+  ],
+  "livestock": [
+    {
+      "id": "animal_gryphon",
+      "name": "Feather-Gryphon",
+      "penName": "Gryphon Coop",
+      "penBuildCostCoins": 150,
+      "animalBuyCostCoins": 60,
+      "maxAnimalsPerPen": 3,
+      "gridWidth": 2,
+      "gridHeight": 2,
+      "produceTimeSeconds": 180,
+      "outputItemId": "item_gryphon_egg",
+      "outputYield": 1,
+      "xpReward": 12,
+      "unlockCitadelLevel": 1,
+      "feedIngredients": [
+        {
+          "itemId": "item_sunwheat",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "animal_mooncalf",
+      "name": "Mooncalf",
+      "penName": "Mooncalf Pasture",
+      "penBuildCostCoins": 450,
+      "animalBuyCostCoins": 140,
+      "maxAnimalsPerPen": 3,
+      "gridWidth": 3,
+      "gridHeight": 2,
+      "produceTimeSeconds": 360,
+      "outputItemId": "item_moonmilk",
+      "outputYield": 1,
+      "xpReward": 22,
+      "unlockCitadelLevel": 2,
+      "feedIngredients": [
+        {
+          "itemId": "item_glowberry",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_sunwheat",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "productionBuildings": [
+    {
+      "id": "bld_mana_bakery",
+      "name": "Mana Bakery",
+      "gridWidth": 2,
+      "gridHeight": 2,
+      "buildCostCoins": 120,
+      "buildTimeSeconds": 30,
+      "populationRequired": 2,
+      "defaultQueueSlots": 2,
+      "maxQueueSlots": 5,
+      "slotUpgradeCostsGems": [
+        10,
+        25,
+        50
+      ],
+      "unlockCitadelLevel": 1,
+      "buildMaterials": []
+    },
+    {
+      "id": "bld_arcane_apothecary",
+      "name": "Arcane Apothecary",
+      "gridWidth": 2,
+      "gridHeight": 2,
+      "buildCostCoins": 220,
+      "buildTimeSeconds": 60,
+      "populationRequired": 2,
+      "defaultQueueSlots": 2,
+      "maxQueueSlots": 5,
+      "slotUpgradeCostsGems": [
+        10,
+        25,
+        50
+      ],
+      "unlockCitadelLevel": 1,
+      "buildMaterials": [
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "bld_runic_forge",
+      "name": "Runic Forge",
+      "gridWidth": 3,
+      "gridHeight": 2,
+      "buildCostCoins": 280,
+      "buildTimeSeconds": 90,
+      "populationRequired": 3,
+      "defaultQueueSlots": 2,
+      "maxQueueSlots": 5,
+      "slotUpgradeCostsGems": [
+        10,
+        25,
+        50
+      ],
+      "unlockCitadelLevel": 1,
+      "buildMaterials": [
+        {
+          "itemId": "item_iron_ore",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "bld_canal_watermill_bakery",
+      "name": "Canal Watermill & Bakery",
+      "gridWidth": 3,
+      "gridHeight": 2,
+      "buildCostCoins": 160,
+      "buildTimeSeconds": 35,
+      "populationRequired": 2,
+      "defaultQueueSlots": 2,
+      "maxQueueSlots": 5,
+      "slotUpgradeCostsGems": [
+        10,
+        25,
+        50
+      ],
+      "unlockCitadelLevel": 1,
+      "buildMaterials": []
+    },
+    {
+      "id": "bld_apothecary_conservatory",
+      "name": "Apothecary Conservatory",
+      "gridWidth": 2,
+      "gridHeight": 2,
+      "buildCostCoins": 240,
+      "buildTimeSeconds": 50,
+      "populationRequired": 2,
+      "defaultQueueSlots": 2,
+      "maxQueueSlots": 5,
+      "slotUpgradeCostsGems": [
+        10,
+        25,
+        50
+      ],
+      "unlockCitadelLevel": 1,
+      "buildMaterials": [
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "bld_aether_beast_sanctuary",
+      "name": "Aether Beast Sanctuary",
+      "gridWidth": 3,
+      "gridHeight": 3,
+      "buildCostCoins": 300,
+      "buildTimeSeconds": 60,
+      "populationRequired": 2,
+      "defaultQueueSlots": 2,
+      "maxQueueSlots": 5,
+      "slotUpgradeCostsGems": [
+        10,
+        25,
+        50
+      ],
+      "unlockCitadelLevel": 1,
+      "buildMaterials": [
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "bld_scholars_relic_archive",
+      "name": "Scholar's Relic Archive",
+      "gridWidth": 2,
+      "gridHeight": 2,
+      "buildCostCoins": 360,
+      "buildTimeSeconds": 70,
+      "populationRequired": 2,
+      "defaultQueueSlots": 2,
+      "maxQueueSlots": 5,
+      "slotUpgradeCostsGems": [
+        10,
+        25,
+        50
+      ],
+      "unlockCitadelLevel": 1,
+      "buildMaterials": [
+        {
+          "itemId": "item_iron_ore",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe_mana_bread",
+      "name": "Mana Bread",
+      "buildingId": "bld_mana_bakery",
+      "outputItemId": "item_mana_bread",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 60,
+      "xpReward": 8,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_sunwheat",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": "recipe_combat_ration",
+      "name": "Combat Ration",
+      "buildingId": "bld_mana_bakery",
+      "outputItemId": "item_combat_ration",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 180,
+      "xpReward": 20,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_sunwheat",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_gryphon_egg",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_glowberry",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_mooncheese_feast",
+      "name": "Mooncheese Feast",
+      "buildingId": "bld_mana_bakery",
+      "outputItemId": "item_mooncheese_feast",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 420,
+      "xpReward": 42,
+      "unlockCitadelLevel": 2,
+      "ingredients": [
+        {
+          "itemId": "item_mana_bread",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_moonmilk",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_glowberry",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_mana_potion",
+      "name": "Mana Potion",
+      "buildingId": "bld_arcane_apothecary",
+      "outputItemId": "item_mana_potion",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 120,
+      "xpReward": 15,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_glowberry",
+          "quantity": 3
+        },
+        {
+          "itemId": "item_sunwheat",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_starlight_salve",
+      "name": "Starlight Salve",
+      "buildingId": "bld_arcane_apothecary",
+      "outputItemId": "item_starlight_salve",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 300,
+      "xpReward": 34,
+      "unlockCitadelLevel": 2,
+      "ingredients": [
+        {
+          "itemId": "item_starleaf",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_moonmilk",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_arcane_elixir",
+      "name": "Arcane Elixir",
+      "buildingId": "bld_arcane_apothecary",
+      "outputItemId": "item_arcane_elixir",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 600,
+      "xpReward": 75,
+      "unlockCitadelLevel": 3,
+      "ingredients": [
+        {
+          "itemId": "item_aetherbloom",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_starleaf",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_mana_potion",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_runic_blade",
+      "name": "Runic Blade",
+      "buildingId": "bld_runic_forge",
+      "outputItemId": "item_runic_blade",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 180,
+      "xpReward": 24,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_iron_ore",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_glowberry",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "recipe_aether_bow",
+      "name": "Aether Bow",
+      "buildingId": "bld_runic_forge",
+      "outputItemId": "item_aether_bow",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 360,
+      "xpReward": 45,
+      "unlockCitadelLevel": 2,
+      "ingredients": [
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_starleaf",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_gryphon_egg",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_ember_staff",
+      "name": "Ember Staff",
+      "buildingId": "bld_runic_forge",
+      "outputItemId": "item_ember_staff",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 660,
+      "xpReward": 88,
+      "unlockCitadelLevel": 3,
+      "ingredients": [
+        {
+          "itemId": "item_ember_steel",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_emberroot",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_aetherbloom",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_royal_bread",
+      "name": "Roti Kerajaan",
+      "buildingId": "bld_canal_watermill_bakery",
+      "outputItemId": "item_royal_bread",
+      "outputQuantity": 2,
+      "craftTimeSeconds": 25,
+      "xpReward": 14,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_sunwheat",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "recipe_spiced_bread",
+      "name": "Spiced Bread",
+      "buildingId": "bld_canal_watermill_bakery",
+      "outputItemId": "item_spiced_bread",
+      "outputQuantity": 2,
+      "craftTimeSeconds": 40,
+      "xpReward": 22,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_sunwheat",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_glowberry",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_vitality_elixir",
+      "name": "Vitality Elixir",
+      "buildingId": "bld_apothecary_conservatory",
+      "outputItemId": "item_vitality_elixir",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 35,
+      "xpReward": 24,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_starleaf",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_moon_essence",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_beast_feed",
+      "name": "Pakan Makhluk Fantasi",
+      "buildingId": "bld_apothecary_conservatory",
+      "outputItemId": "item_beast_feed",
+      "outputQuantity": 2,
+      "craftTimeSeconds": 30,
+      "xpReward": 18,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_sunwheat",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_glowberry",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_copper_ore",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_harvest_gryphon_feather",
+      "name": "Panen Bulu Gryphon",
+      "buildingId": "bld_aether_beast_sanctuary",
+      "outputItemId": "item_gryphon_feather",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 40,
+      "xpReward": 26,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_beast_feed",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_harvest_runic_moss",
+      "name": "Panen Runic Moss",
+      "buildingId": "bld_aether_beast_sanctuary",
+      "outputItemId": "item_runic_moss",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 40,
+      "xpReward": 25,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_beast_feed",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_archive_moon_essence",
+      "name": "Ekstrak Embun Bulan",
+      "buildingId": "bld_scholars_relic_archive",
+      "outputItemId": "item_moon_essence",
+      "outputQuantity": 2,
+      "craftTimeSeconds": 25,
+      "xpReward": 16,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_starleaf",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_glowberry",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "recipe_archive_relic_codex",
+      "name": "Relik Arcane Elixir",
+      "buildingId": "bld_scholars_relic_archive",
+      "outputItemId": "item_arcane_elixir",
+      "outputQuantity": 1,
+      "craftTimeSeconds": 45,
+      "xpReward": 40,
+      "unlockCitadelLevel": 1,
+      "ingredients": [
+        {
+          "itemId": "item_gryphon_feather",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_runic_moss",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit_vanguard",
+      "name": "Vanguard",
+      "role": "Frontline",
+      "combatPower": 15,
+      "populationCost": 2,
+      "trainTimeSeconds": 120,
+      "trainCostCoins": 40,
+      "xpReward": 25,
+      "unlockCitadelLevel": 1,
+      "logisticsCost": [
+        {
+          "itemId": "item_combat_ration",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_runic_blade",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "unit_arcane_archer",
+      "name": "Arcane Archer",
+      "role": "Ranged",
+      "combatPower": 35,
+      "populationCost": 3,
+      "trainTimeSeconds": 300,
+      "trainCostCoins": 110,
+      "xpReward": 55,
+      "unlockCitadelLevel": 2,
+      "logisticsCost": [
+        {
+          "itemId": "item_combat_ration",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_aether_bow",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_mana_potion",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "unit_battlemage",
+      "name": "Battlemage",
+      "role": "Arcane",
+      "combatPower": 75,
+      "populationCost": 5,
+      "trainTimeSeconds": 600,
+      "trainCostCoins": 250,
+      "xpReward": 120,
+      "unlockCitadelLevel": 3,
+      "logisticsCost": [
+        {
+          "itemId": "item_mooncheese_feast",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_ember_staff",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_arcane_elixir",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "tradingWorlds": [
+    {
+      "id": "world_pyrelia",
+      "name": "Pyrelia, The Forge-Realm",
+      "theme": "Volcanic Forge",
+      "unlockCitadelLevel": 1,
+      "travelTimeSeconds": 180,
+      "baseAmbushRisk": 0.25,
+      "minEscortPower": 10,
+      "recommendedEscortPower": 30,
+      "xpRewardPerTrade": 30,
+      "demandExports": [
+        {
+          "itemId": "item_sunwheat",
+          "minMultiplier": 1.4,
+          "maxMultiplier": 1.7
+        },
+        {
+          "itemId": "item_mana_bread",
+          "minMultiplier": 1.4,
+          "maxMultiplier": 1.75
+        },
+        {
+          "itemId": "item_combat_ration",
+          "minMultiplier": 1.35,
+          "maxMultiplier": 1.65
+        },
+        {
+          "itemId": "item_mana_potion",
+          "minMultiplier": 1.35,
+          "maxMultiplier": 1.7
+        },
+        {
+          "itemId": "item_moonmilk",
+          "minMultiplier": 1.4,
+          "maxMultiplier": 1.75
+        }
+      ],
+      "availableImports": [
+        {
+          "itemId": "item_iron_ore",
+          "importPriceCoins": 20,
+          "stockPerCycle": 12,
+          "unlockCitadelLevel": 1
+        },
+        {
+          "itemId": "item_ember_steel",
+          "importPriceCoins": 80,
+          "stockPerCycle": 6,
+          "unlockCitadelLevel": 3
+        }
+      ]
+    },
+    {
+      "id": "world_sylvanis",
+      "name": "Sylvanis, The Sky-Isles",
+      "theme": "Floating Forest",
+      "unlockCitadelLevel": 2,
+      "travelTimeSeconds": 360,
+      "baseAmbushRisk": 0.45,
+      "minEscortPower": 30,
+      "recommendedEscortPower": 75,
+      "xpRewardPerTrade": 65,
+      "demandExports": [
+        {
+          "itemId": "item_emberroot",
+          "minMultiplier": 1.45,
+          "maxMultiplier": 1.85
+        },
+        {
+          "itemId": "item_runic_blade",
+          "minMultiplier": 1.4,
+          "maxMultiplier": 1.75
+        },
+        {
+          "itemId": "item_starlight_salve",
+          "minMultiplier": 1.45,
+          "maxMultiplier": 1.85
+        },
+        {
+          "itemId": "item_gryphon_egg",
+          "minMultiplier": 1.4,
+          "maxMultiplier": 1.7
+        },
+        {
+          "itemId": "item_mooncheese_feast",
+          "minMultiplier": 1.45,
+          "maxMultiplier": 1.8
+        }
+      ],
+      "availableImports": [
+        {
+          "itemId": "item_skywood_timber",
+          "importPriceCoins": 35,
+          "stockPerCycle": 10,
+          "unlockCitadelLevel": 2
+        },
+        {
+          "itemId": "item_astral_deed",
+          "importPriceCoins": 150,
+          "stockPerCycle": 3,
+          "unlockCitadelLevel": 2
+        }
+      ]
+    },
+    {
+      "id": "world_frostheim",
+      "name": "Frostheim, The Glacial Citadel",
+      "theme": "Frozen Fortress",
+      "unlockCitadelLevel": 3,
+      "travelTimeSeconds": 600,
+      "baseAmbushRisk": 0.65,
+      "minEscortPower": 75,
+      "recommendedEscortPower": 160,
+      "xpRewardPerTrade": 120,
+      "demandExports": [
+        {
+          "itemId": "item_emberroot",
+          "minMultiplier": 1.5,
+          "maxMultiplier": 1.9
+        },
+        {
+          "itemId": "item_aether_bow",
+          "minMultiplier": 1.5,
+          "maxMultiplier": 1.85
+        },
+        {
+          "itemId": "item_ember_staff",
+          "minMultiplier": 1.55,
+          "maxMultiplier": 2.0
+        },
+        {
+          "itemId": "item_arcane_elixir",
+          "minMultiplier": 1.55,
+          "maxMultiplier": 2.0
+        },
+        {
+          "itemId": "item_mooncheese_feast",
+          "minMultiplier": 1.5,
+          "maxMultiplier": 1.85
+        }
+      ],
+      "availableImports": [
+        {
+          "itemId": "item_frost_crystal",
+          "importPriceCoins": 65,
+          "stockPerCycle": 8,
+          "unlockCitadelLevel": 3
+        },
+        {
+          "itemId": "item_astral_deed",
+          "importPriceCoins": 140,
+          "stockPerCycle": 4,
+          "unlockCitadelLevel": 3
+        }
+      ]
+    }
+  ],
+  "coreBuildings": [
+    {
+      "id": "bld_citadel",
+      "name": "Citadel",
+      "gridWidth": 4,
+      "gridHeight": 4,
+      "baseBuildCostCoins": 0,
+      "populationProvided": 6,
+      "storageCapacityBonus": 0,
+      "maxCount": 1,
+      "buildMaterials": []
+    },
+    {
+      "id": "bld_silo",
+      "name": "Aether Silo",
+      "gridWidth": 2,
+      "gridHeight": 2,
+      "baseBuildCostCoins": 0,
+      "populationProvided": 0,
+      "storageCapacityBonus": 25,
+      "maxCount": 1,
+      "buildMaterials": []
+    },
+    {
+      "id": "bld_barn",
+      "name": "Grand Barn",
+      "gridWidth": 3,
+      "gridHeight": 2,
+      "baseBuildCostCoins": 0,
+      "populationProvided": 0,
+      "storageCapacityBonus": 30,
+      "maxCount": 1,
+      "buildMaterials": []
+    },
+    {
+      "id": "bld_cottage",
+      "name": "Peasant Cottage",
+      "gridWidth": 2,
+      "gridHeight": 2,
+      "baseBuildCostCoins": 100,
+      "populationProvided": 6,
+      "storageCapacityBonus": 0,
+      "maxCount": 10,
+      "buildMaterials": [
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "bld_barracks",
+      "name": "Warriors' Barracks",
+      "gridWidth": 3,
+      "gridHeight": 3,
+      "baseBuildCostCoins": 180,
+      "populationProvided": 0,
+      "storageCapacityBonus": 0,
+      "maxCount": 1,
+      "buildMaterials": [
+        {
+          "itemId": "item_iron_ore",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "bld_astral_portal",
+      "name": "Astral Portal Dock",
+      "gridWidth": 3,
+      "gridHeight": 3,
+      "baseBuildCostCoins": 250,
+      "populationProvided": 0,
+      "storageCapacityBonus": 0,
+      "maxCount": 1,
+      "buildMaterials": [
+        {
+          "itemId": "item_iron_ore",
+          "quantity": 3
+        },
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "civilizationLevels": [
+    {
+      "level": 1,
+      "requiredXp": 0,
+      "upgradeCostCoins": 0,
+      "maxCropPlots": 28,
+      "maxCottages": 6,
+      "basePopulation": 6,
+      "upgradeMaterials": []
+    },
+    {
+      "level": 2,
+      "requiredXp": 250,
+      "upgradeCostCoins": 350,
+      "maxCropPlots": 45,
+      "maxCottages": 10,
+      "basePopulation": 10,
+      "upgradeMaterials": [
+        {
+          "itemId": "item_iron_ore",
+          "quantity": 4
+        },
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "requiredXp": 900,
+      "upgradeCostCoins": 1100,
+      "maxCropPlots": 68,
+      "maxCottages": 15,
+      "basePopulation": 14,
+      "upgradeMaterials": [
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 6
+        },
+        {
+          "itemId": "item_frost_crystal",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "requiredXp": 2400,
+      "upgradeCostCoins": 2800,
+      "maxCropPlots": 96,
+      "maxCottages": 22,
+      "basePopulation": 18,
+      "upgradeMaterials": [
+        {
+          "itemId": "item_ember_steel",
+          "quantity": 6
+        },
+        {
+          "itemId": "item_frost_crystal",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "requiredXp": 5500,
+      "upgradeCostCoins": 6000,
+      "maxCropPlots": 140,
+      "maxCottages": 32,
+      "basePopulation": 24,
+      "upgradeMaterials": [
+        {
+          "itemId": "item_ember_steel",
+          "quantity": 10
+        },
+        {
+          "itemId": "item_frost_crystal",
+          "quantity": 10
+        },
+        {
+          "itemId": "item_astral_deed",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "landExpansions": [
+    {
+      "id": "zone_east_meadow",
+      "name": "East Sun-Meadow",
+      "unlockCitadelLevel": 2,
+      "unlockCostCoins": 400,
+      "tilesUnlocked": 36,
+      "xpReward": 60,
+      "requiredMaterials": [
+        {
+          "itemId": "item_astral_deed",
+          "quantity": 1
+        },
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "zone_north_grove",
+      "name": "North Starlight Grove",
+      "unlockCitadelLevel": 3,
+      "unlockCostCoins": 1200,
+      "tilesUnlocked": 48,
+      "xpReward": 140,
+      "requiredMaterials": [
+        {
+          "itemId": "item_astral_deed",
+          "quantity": 2
+        },
+        {
+          "itemId": "item_frost_crystal",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "zone_west_plateau",
+      "name": "West Ember Plateau",
+      "unlockCitadelLevel": 4,
+      "unlockCostCoins": 2800,
+      "tilesUnlocked": 64,
+      "xpReward": 260,
+      "requiredMaterials": [
+        {
+          "itemId": "item_astral_deed",
+          "quantity": 3
+        },
+        {
+          "itemId": "item_ember_steel",
+          "quantity": 5
+        }
+      ]
+    }
+  ],
+  "expeditions": [
+    {
+      "id": "exp_whispering_quarry",
+      "name": "Whispering Quarry",
+      "unlockCitadelLevel": 1,
+      "durationSeconds": 150,
+      "recommendedPower": 25,
+      "rewardCoins": 60,
+      "rewardXp": 30,
+      "rewardItems": [
+        {
+          "itemId": "item_iron_ore",
+          "quantity": 3
+        },
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "exp_verdant_ruins",
+      "name": "Verdant Sky-Ruins",
+      "unlockCitadelLevel": 2,
+      "durationSeconds": 360,
+      "recommendedPower": 70,
+      "rewardCoins": 180,
+      "rewardXp": 75,
+      "rewardItems": [
+        {
+          "itemId": "item_skywood_timber",
+          "quantity": 4
+        },
+        {
+          "itemId": "item_frost_crystal",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "exp_cinder_vault",
+      "name": "Cinder Vault Rift",
+      "unlockCitadelLevel": 3,
+      "durationSeconds": 600,
+      "recommendedPower": 150,
+      "rewardCoins": 420,
+      "rewardXp": 160,
+      "rewardItems": [
+        {
+          "itemId": "item_ember_steel",
+          "quantity": 3
+        },
+        {
+          "itemId": "item_frost_crystal",
+          "quantity": 3
+        },
+        {
+          "itemId": "item_astral_deed",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}
