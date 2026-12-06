@@ -1,0 +1,387 @@
+{
+  "assetName": "medieval_villager",
+  "variant": "male",
+  "license": "CC0-1.0",
+  "units": "1 unit = 1 meter",
+  "coordinateSystem": {
+    "up": "+Y",
+    "forward": "+Z",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "triangleCount": 1244,
+  "boundsWorld": {
+    "min": [
+      -0.3171,
+      -0.0,
+      -0.1275
+    ],
+    "max": [
+      0.3171,
+      1.757,
+      0.13
+    ],
+    "heightMeters": 1.757
+  },
+  "materials": {
+    "M_Linen_Tunic": {
+      "hex": "#C2A36B",
+      "metallic": 0.0,
+      "roughness": 0.9
+    },
+    "M_Linen_Trim": {
+      "hex": "#8A6F45",
+      "metallic": 0.0,
+      "roughness": 0.9
+    },
+    "M_Wool_Trousers": {
+      "hex": "#5A5044",
+      "metallic": 0.0,
+      "roughness": 0.95
+    },
+    "M_Leather_Belt": {
+      "hex": "#4A3220",
+      "metallic": 0.0,
+      "roughness": 0.7
+    },
+    "M_Leather_Pouch": {
+      "hex": "#6B4A2A",
+      "metallic": 0.0,
+      "roughness": 0.75
+    },
+    "M_Leather_Boots": {
+      "hex": "#5C3D22",
+      "metallic": 0.0,
+      "roughness": 0.65
+    },
+    "M_Skin": {
+      "hex": "#DDA982",
+      "metallic": 0.0,
+      "roughness": 0.8
+    },
+    "M_Hair": {
+      "hex": "#3E2A18",
+      "metallic": 0.0,
+      "roughness": 0.85
+    },
+    "M_Eyes": {
+      "hex": "#201A14",
+      "metallic": 0.0,
+      "roughness": 0.4
+    },
+    "M_Metal_Buckle": {
+      "hex": "#B08D3E",
+      "metallic": 0.85,
+      "roughness": 0.35
+    }
+  },
+  "skeleton": [
+    {
+      "name": "Root",
+      "unityPath": "Root",
+      "role": "root",
+      "worldPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "Hips",
+      "unityPath": "Root/Hips",
+      "role": "joint",
+      "worldPivot": [
+        0.0,
+        0.94,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "Spine",
+      "unityPath": "Root/Hips/Spine",
+      "role": "joint",
+      "worldPivot": [
+        0.0,
+        1.06,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "Chest",
+      "unityPath": "Root/Hips/Spine/Chest",
+      "role": "joint",
+      "worldPivot": [
+        0.0,
+        1.24,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "Torso_Tunic",
+      "unityPath": "Root/Hips/Spine/Chest/Torso_Tunic",
+      "role": "mesh",
+      "worldPivot": [
+        0.0,
+        1.24,
+        0.0
+      ],
+      "materials": [
+        "M_Linen_Tunic",
+        "M_Linen_Trim"
+      ]
+    },
+    {
+      "name": "Neck",
+      "unityPath": "Root/Hips/Spine/Chest/Neck",
+      "role": "joint",
+      "worldPivot": [
+        0.0,
+        1.45,
+        0.0
+      ],
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "Head",
+      "unityPath": "Root/Hips/Spine/Chest/Neck/Head",
+      "role": "joint_mesh",
+      "worldPivot": [
+        0.0,
+        1.52,
+        0.0
+      ],
+      "materials": [
+        "M_Skin",
+        "M_Eyes",
+        "M_Hair"
+      ]
+    },
+    {
+      "name": "LeftArm",
+      "unityPath": "Root/Hips/Spine/Chest/LeftArm",
+      "role": "joint_mesh",
+      "worldPivot": [
+        0.215,
+        1.41,
+        0.0
+      ],
+      "materials": [
+        "M_Linen_Tunic",
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "LeftLowerArm",
+      "unityPath": "Root/Hips/Spine/Chest/LeftArm/LeftLowerArm",
+      "role": "joint_mesh",
+      "worldPivot": [
+        0.2526,
+        1.1426,
+        0.0
+      ],
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "LeftHand",
+      "unityPath": "Root/Hips/Spine/Chest/LeftArm/LeftLowerArm/LeftHand",
+      "role": "joint_mesh",
+      "worldPivot": [
+        0.2874,
+        0.8951,
+        0.0
+      ],
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "RightArm",
+      "unityPath": "Root/Hips/Spine/Chest/RightArm",
+      "role": "joint_mesh",
+      "worldPivot": [
+        -0.215,
+        1.41,
+        0.0
+      ],
+      "materials": [
+        "M_Linen_Tunic",
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "RightLowerArm",
+      "unityPath": "Root/Hips/Spine/Chest/RightArm/RightLowerArm",
+      "role": "joint_mesh",
+      "worldPivot": [
+        -0.2526,
+        1.1426,
+        0.0
+      ],
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "RightHand",
+      "unityPath": "Root/Hips/Spine/Chest/RightArm/RightLowerArm/RightHand",
+      "role": "joint_mesh",
+      "worldPivot": [
+        -0.2874,
+        0.8951,
+        0.0
+      ],
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "Belt_Pouch",
+      "unityPath": "Root/Hips/Belt_Pouch",
+      "role": "mesh",
+      "worldPivot": [
+        0.0,
+        0.94,
+        0.0
+      ],
+      "materials": [
+        "M_Leather_Belt",
+        "M_Metal_Buckle",
+        "M_Leather_Pouch"
+      ]
+    },
+    {
+      "name": "LeftLeg",
+      "unityPath": "Root/Hips/LeftLeg",
+      "role": "joint_mesh",
+      "worldPivot": [
+        0.105,
+        0.94,
+        0.0
+      ],
+      "materials": [
+        "M_Wool_Trousers"
+      ]
+    },
+    {
+      "name": "LeftLowerLeg",
+      "unityPath": "Root/Hips/LeftLeg/LeftLowerLeg",
+      "role": "joint_mesh",
+      "worldPivot": [
+        0.105,
+        0.5,
+        0.0
+      ],
+      "materials": [
+        "M_Wool_Trousers"
+      ]
+    },
+    {
+      "name": "LeftFoot",
+      "unityPath": "Root/Hips/LeftLeg/LeftLowerLeg/LeftFoot",
+      "role": "joint",
+      "worldPivot": [
+        0.105,
+        0.08,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "Boot_Left",
+      "unityPath": "Root/Hips/LeftLeg/LeftLowerLeg/LeftFoot/Boot_Left",
+      "role": "mesh",
+      "worldPivot": [
+        0.105,
+        0.08,
+        0.0
+      ],
+      "materials": [
+        "M_Leather_Boots"
+      ]
+    },
+    {
+      "name": "RightLeg",
+      "unityPath": "Root/Hips/RightLeg",
+      "role": "joint_mesh",
+      "worldPivot": [
+        -0.105,
+        0.94,
+        0.0
+      ],
+      "materials": [
+        "M_Wool_Trousers"
+      ]
+    },
+    {
+      "name": "RightLowerLeg",
+      "unityPath": "Root/Hips/RightLeg/RightLowerLeg",
+      "role": "joint_mesh",
+      "worldPivot": [
+        -0.105,
+        0.5,
+        0.0
+      ],
+      "materials": [
+        "M_Wool_Trousers"
+      ]
+    },
+    {
+      "name": "RightFoot",
+      "unityPath": "Root/Hips/RightLeg/RightLowerLeg/RightFoot",
+      "role": "joint",
+      "worldPivot": [
+        -0.105,
+        0.08,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "Boot_Right",
+      "unityPath": "Root/Hips/RightLeg/RightLowerLeg/RightFoot/Boot_Right",
+      "role": "mesh",
+      "worldPivot": [
+        -0.105,
+        0.08,
+        0.0
+      ],
+      "materials": [
+        "M_Leather_Boots"
+      ]
+    }
+  ],
+  "unity": {
+    "recommendedImporter": "com.unity.cloud.gltfast",
+    "setupScript": "Assets/Scripts/Characters/MedievalVillagerSetup.cs",
+    "humanoidMappingOptional": {
+      "Hips": "Hips",
+      "Spine": "Spine",
+      "Chest": "Chest",
+      "Neck": "Neck",
+      "Head": "Head",
+      "LeftUpperArm": "LeftArm",
+      "LeftLowerArm": "LeftLowerArm",
+      "LeftHand": "LeftHand",
+      "RightUpperArm": "RightArm",
+      "RightLowerArm": "RightLowerArm",
+      "RightHand": "RightHand",
+      "LeftUpperLeg": "LeftLeg",
+      "LeftLowerLeg": "LeftLowerLeg",
+      "LeftFoot": "LeftFoot",
+      "RightUpperLeg": "RightLeg",
+      "RightLowerLeg": "RightLowerLeg",
+      "RightFoot": "RightFoot"
+    }
+  }
+}

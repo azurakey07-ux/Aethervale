@@ -1,0 +1,37 @@
+{
+  "name": "Feather-Gryphon",
+  "file": "creature_feather_gryphon.glb",
+  "dimensions": {
+    "length": 1.15,
+    "height": 1.18,
+    "width": 1.35
+  },
+  "triangle_count": 1972,
+  "materials": [
+    "GryphonBody",
+    "GryphonBeak",
+    "GryphonWing",
+    "GryphonLeg",
+    "GryphonEyes"
+  ],
+  "bones": [
+    "Root",
+    "Body",
+    "Neck",
+    "Head",
+    "Tail",
+    "TailTip",
+    "FrontLeftLeg",
+    "FrontLeftLowerLeg",
+    "FrontRightLeg",
+    "FrontRightLowerLeg",
+    "BackLeftLeg",
+    "BackLeftLowerLeg",
+    "BackRightLeg",
+    "BackRightLowerLeg",
+    "LeftWing",
+    "LeftWingTip",
+    "RightWing",
+    "RightWingTip"
+  ]
+}

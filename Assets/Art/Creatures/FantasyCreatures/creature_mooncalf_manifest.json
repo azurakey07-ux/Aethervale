@@ -1,0 +1,41 @@
+{
+  "name": "Mooncalf",
+  "file": "creature_mooncalf.glb",
+  "dimensions": {
+    "length": 1.05,
+    "height": 1.32,
+    "width": 0.72
+  },
+  "triangle_count": 2208,
+  "materials": [
+    "MooncalfBody",
+    "MooncalfEyes",
+    "MooncalfHorn",
+    "MooncalfLeg"
+  ],
+  "emissive_parts": [
+    "Eyes",
+    "Horn",
+    "TailOrb"
+  ],
+  "bones": [
+    "Root",
+    "Body",
+    "Neck",
+    "Head",
+    "Tail",
+    "TailTip",
+    "FrontLeftLeg",
+    "FrontLeftLowerLeg",
+    "FrontRightLeg",
+    "FrontRightLowerLeg",
+    "BackLeftLeg",
+    "BackLeftLowerLeg",
+    "BackRightLeg",
+    "BackRightLowerLeg",
+    "LeftWing",
+    "LeftWingTip",
+    "RightWing",
+    "RightWingTip"
+  ]
+}

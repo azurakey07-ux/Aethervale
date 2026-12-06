@@ -1,0 +1,627 @@
+{
+  "asset": {
+    "name": "medieval_baker",
+    "file": "medieval_baker.glb",
+    "format": "glTF 2.0 binary",
+    "generator": "generate_4_villagers_pack.py v1.0",
+    "game": "Aethervale: Realm & Harvest",
+    "fileSizeBytes": 102668
+  },
+  "conventions": {
+    "units": "1 unit = 1 meter",
+    "upAxis": "+Y",
+    "forwardAxis": "+Z",
+    "rootPivot": "(0,0,0) di tanah, di antara telapak kaki",
+    "rig": "rigid hierarchy, pivot di sendi",
+    "handedness": "glTF right-handed (+X = kiri karakter); glTFast mirror otomatis ke Unity"
+  },
+  "boundsWorld": {
+    "min": [
+      -0.322898,
+      0.0,
+      -0.151
+    ],
+    "max": [
+      0.322898,
+      1.72,
+      0.19
+    ]
+  },
+  "heightMeters": 1.72,
+  "triangleCount": 1212,
+  "vertexCount": 3636,
+  "materials": [
+    {
+      "name": "M_Linen_Tunic",
+      "baseColorHexSrgb": "#BE8F6A",
+      "metallic": 0,
+      "roughness": 0.9,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.51492,
+        0.27468,
+        0.14413,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Linen_Trim",
+      "baseColorHexSrgb": "#8F6844",
+      "metallic": 0,
+      "roughness": 0.9,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.27468,
+        0.13843,
+        0.05781,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Chef_Hat",
+      "baseColorHexSrgb": "#F2EAD8",
+      "metallic": 0,
+      "roughness": 0.85,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.88792,
+        0.82279,
+        0.68669,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Apron_Linen",
+      "baseColorHexSrgb": "#F2EAD8",
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.88792,
+        0.82279,
+        0.68669,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Hair",
+      "baseColorHexSrgb": "#5A4028",
+      "metallic": 0,
+      "roughness": 0.85,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.10224,
+        0.05127,
+        0.02122,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Wool_Trousers",
+      "baseColorHexSrgb": "#5A5044",
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.10224,
+        0.08022,
+        0.05781,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Leather_Belt",
+      "baseColorHexSrgb": "#4A3220",
+      "metallic": 0,
+      "roughness": 0.7,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.06848,
+        0.0319,
+        0.01444,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Leather_Boots",
+      "baseColorHexSrgb": "#5C3D22",
+      "metallic": 0,
+      "roughness": 0.65,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.10702,
+        0.04667,
+        0.016,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Skin",
+      "baseColorHexSrgb": "#DDA982",
+      "metallic": 0,
+      "roughness": 0.8,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.72306,
+        0.39676,
+        0.22323,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Eyes",
+      "baseColorHexSrgb": "#201A14",
+      "metallic": 0,
+      "roughness": 0.4,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.01444,
+        0.01033,
+        0.007,
+        1.0
+      ]
+    },
+    {
+      "name": "M_Metal_Buckle",
+      "baseColorHexSrgb": "#B08D3E",
+      "metallic": 0.85,
+      "roughness": 0.35,
+      "emissiveScale": 0,
+      "baseColorFactorLinear": [
+        0.43415,
+        0.26636,
+        0.04817,
+        1.0
+      ]
+    }
+  ],
+  "skeleton": [
+    {
+      "name": "Root",
+      "parent": null,
+      "unityPath": "Root",
+      "localPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "worldPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hasMesh": false,
+      "materials": []
+    },
+    {
+      "name": "Hips",
+      "parent": "Root",
+      "unityPath": "Root/Hips",
+      "localPosition": [
+        0,
+        0.9,
+        0
+      ],
+      "worldPivot": [
+        0.0,
+        0.9,
+        0.0
+      ],
+      "hasMesh": false,
+      "materials": []
+    },
+    {
+      "name": "Spine",
+      "parent": "Hips",
+      "unityPath": "Root/Hips/Spine",
+      "localPosition": [
+        0,
+        0.12,
+        0
+      ],
+      "worldPivot": [
+        0.0,
+        1.02,
+        0.0
+      ],
+      "hasMesh": false,
+      "materials": []
+    },
+    {
+      "name": "Chest",
+      "parent": "Spine",
+      "unityPath": "Root/Hips/Spine/Chest",
+      "localPosition": [
+        0,
+        0.16,
+        0
+      ],
+      "worldPivot": [
+        0.0,
+        1.18,
+        0.0
+      ],
+      "hasMesh": false,
+      "materials": []
+    },
+    {
+      "name": "Torso_Tunic",
+      "parent": "Chest",
+      "unityPath": "Root/Hips/Spine/Chest/Torso_Tunic",
+      "localPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "worldPivot": [
+        0.0,
+        1.18,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Linen_Tunic",
+        "M_Linen_Trim",
+        "M_Apron_Linen"
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Chest",
+      "unityPath": "Root/Hips/Spine/Chest/Neck",
+      "localPosition": [
+        0,
+        0.19,
+        0
+      ],
+      "worldPivot": [
+        0.0,
+        1.37,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "Head",
+      "parent": "Neck",
+      "unityPath": "Root/Hips/Spine/Chest/Neck/Head",
+      "localPosition": [
+        0,
+        0.07,
+        0
+      ],
+      "worldPivot": [
+        0.0,
+        1.44,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Skin",
+        "M_Eyes",
+        "M_Hair",
+        "M_Linen_Trim",
+        "M_Chef_Hat"
+      ]
+    },
+    {
+      "name": "LeftArm",
+      "parent": "Chest",
+      "unityPath": "Root/Hips/Spine/Chest/LeftArm",
+      "localPosition": [
+        0.22,
+        0.15,
+        0
+      ],
+      "worldPivot": [
+        0.22,
+        1.33,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Linen_Tunic",
+        "M_Linen_Trim"
+      ]
+    },
+    {
+      "name": "LeftLowerArm",
+      "parent": "LeftArm",
+      "unityPath": "Root/Hips/Spine/Chest/LeftArm/LeftLowerArm",
+      "localPosition": [
+        0,
+        -0.26,
+        0
+      ],
+      "worldPivot": [
+        0.25169,
+        1.07194,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "LeftHand",
+      "parent": "LeftLowerArm",
+      "unityPath": "Root/Hips/Spine/Chest/LeftArm/LeftLowerArm/LeftHand",
+      "localPosition": [
+        0,
+        -0.24,
+        0
+      ],
+      "worldPivot": [
+        0.28093,
+        0.83373,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "RightArm",
+      "parent": "Chest",
+      "unityPath": "Root/Hips/Spine/Chest/RightArm",
+      "localPosition": [
+        -0.22,
+        0.15,
+        0
+      ],
+      "worldPivot": [
+        -0.22,
+        1.33,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Linen_Tunic",
+        "M_Linen_Trim"
+      ]
+    },
+    {
+      "name": "RightLowerArm",
+      "parent": "RightArm",
+      "unityPath": "Root/Hips/Spine/Chest/RightArm/RightLowerArm",
+      "localPosition": [
+        0,
+        -0.26,
+        0
+      ],
+      "worldPivot": [
+        -0.25169,
+        1.07194,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "RightHand",
+      "parent": "RightLowerArm",
+      "unityPath": "Root/Hips/Spine/Chest/RightArm/RightLowerArm/RightHand",
+      "localPosition": [
+        0,
+        -0.24,
+        0
+      ],
+      "worldPivot": [
+        -0.28093,
+        0.83373,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Skin"
+      ]
+    },
+    {
+      "name": "Belt_Pouch",
+      "parent": "Hips",
+      "unityPath": "Root/Hips/Belt_Pouch",
+      "localPosition": [
+        0,
+        0.06,
+        0
+      ],
+      "worldPivot": [
+        0.0,
+        0.96,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Leather_Belt",
+        "M_Metal_Buckle",
+        "M_Apron_Linen",
+        "M_Linen_Trim"
+      ]
+    },
+    {
+      "name": "LeftLeg",
+      "parent": "Hips",
+      "unityPath": "Root/Hips/LeftLeg",
+      "localPosition": [
+        0.095,
+        -0.02,
+        0
+      ],
+      "worldPivot": [
+        0.095,
+        0.88,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Wool_Trousers"
+      ]
+    },
+    {
+      "name": "LeftLowerLeg",
+      "parent": "LeftLeg",
+      "unityPath": "Root/Hips/LeftLeg/LeftLowerLeg",
+      "localPosition": [
+        0,
+        -0.42,
+        0
+      ],
+      "worldPivot": [
+        0.095,
+        0.46,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Wool_Trousers"
+      ]
+    },
+    {
+      "name": "LeftFoot",
+      "parent": "LeftLowerLeg",
+      "unityPath": "Root/Hips/LeftLeg/LeftLowerLeg/LeftFoot",
+      "localPosition": [
+        0,
+        -0.35,
+        0
+      ],
+      "worldPivot": [
+        0.095,
+        0.11,
+        0.0
+      ],
+      "hasMesh": false,
+      "materials": []
+    },
+    {
+      "name": "Boot_Left",
+      "parent": "LeftFoot",
+      "unityPath": "Root/Hips/LeftLeg/LeftLowerLeg/LeftFoot/Boot_Left",
+      "localPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "worldPivot": [
+        0.095,
+        0.11,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Leather_Boots",
+        "M_Leather_Belt"
+      ]
+    },
+    {
+      "name": "RightLeg",
+      "parent": "Hips",
+      "unityPath": "Root/Hips/RightLeg",
+      "localPosition": [
+        -0.095,
+        -0.02,
+        0
+      ],
+      "worldPivot": [
+        -0.095,
+        0.88,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Wool_Trousers"
+      ]
+    },
+    {
+      "name": "RightLowerLeg",
+      "parent": "RightLeg",
+      "unityPath": "Root/Hips/RightLeg/RightLowerLeg",
+      "localPosition": [
+        0,
+        -0.42,
+        0
+      ],
+      "worldPivot": [
+        -0.095,
+        0.46,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Wool_Trousers"
+      ]
+    },
+    {
+      "name": "RightFoot",
+      "parent": "RightLowerLeg",
+      "unityPath": "Root/Hips/RightLeg/RightLowerLeg/RightFoot",
+      "localPosition": [
+        0,
+        -0.35,
+        0
+      ],
+      "worldPivot": [
+        -0.095,
+        0.11,
+        0.0
+      ],
+      "hasMesh": false,
+      "materials": []
+    },
+    {
+      "name": "Boot_Right",
+      "parent": "RightFoot",
+      "unityPath": "Root/Hips/RightLeg/RightLowerLeg/RightFoot/Boot_Right",
+      "localPosition": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "worldPivot": [
+        -0.095,
+        0.11,
+        0.0
+      ],
+      "hasMesh": true,
+      "materials": [
+        "M_Leather_Boots",
+        "M_Leather_Belt"
+      ]
+    }
+  ],
+  "nodeContract": {
+    "expectedPaths": [
+      "Root",
+      "Root/Hips",
+      "Root/Hips/Spine",
+      "Root/Hips/Spine/Chest",
+      "Root/Hips/Spine/Chest/Torso_Tunic",
+      "Root/Hips/Spine/Chest/Neck",
+      "Root/Hips/Spine/Chest/Neck/Head",
+      "Root/Hips/Spine/Chest/LeftArm",
+      "Root/Hips/Spine/Chest/LeftArm/LeftLowerArm",
+      "Root/Hips/Spine/Chest/LeftArm/LeftLowerArm/LeftHand",
+      "Root/Hips/Spine/Chest/RightArm",
+      "Root/Hips/Spine/Chest/RightArm/RightLowerArm",
+      "Root/Hips/Spine/Chest/RightArm/RightLowerArm/RightHand",
+      "Root/Hips/Belt_Pouch",
+      "Root/Hips/LeftLeg",
+      "Root/Hips/LeftLeg/LeftLowerLeg",
+      "Root/Hips/LeftLeg/LeftLowerLeg/LeftFoot",
+      "Root/Hips/LeftLeg/LeftLowerLeg/LeftFoot/Boot_Left",
+      "Root/Hips/RightLeg",
+      "Root/Hips/RightLeg/RightLowerLeg",
+      "Root/Hips/RightLeg/RightLowerLeg/RightFoot",
+      "Root/Hips/RightLeg/RightLowerLeg/RightFoot/Boot_Right"
+    ],
+    "count": 22
+  },
+  "license": "CC0 — aset prosedural orisinal"
+}

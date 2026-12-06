@@ -1,0 +1,42 @@
+{
+  "name": "Runic Mossback Tortoise",
+  "file": "creature_aether_tortoise.glb",
+  "dimensions": {
+    "length": 1.38,
+    "height": 0.98,
+    "width": 1.22
+  },
+  "triangle_count": 1788,
+  "materials": [
+    "TortoiseShell",
+    "TortoiseRunes",
+    "TortoiseCrystal",
+    "TortoiseBody",
+    "TortoiseMushroom"
+  ],
+  "emissive_parts": [
+    "Runes",
+    "Crystals",
+    "Mushrooms"
+  ],
+  "bones": [
+    "Root",
+    "Body",
+    "Neck",
+    "Head",
+    "Tail",
+    "TailTip",
+    "FrontLeftLeg",
+    "FrontLeftLowerLeg",
+    "FrontRightLeg",
+    "FrontRightLowerLeg",
+    "BackLeftLeg",
+    "BackLeftLowerLeg",
+    "BackRightLeg",
+    "BackRightLowerLeg",
+    "LeftWing",
+    "LeftWingTip",
+    "RightWing",
+    "RightWingTip"
+  ]
+}

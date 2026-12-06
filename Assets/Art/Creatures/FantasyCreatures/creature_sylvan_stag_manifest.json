@@ -1,0 +1,39 @@
+{
+  "name": "Sylvan Spirit-Stag",
+  "file": "creature_sylvan_stag.glb",
+  "dimensions": {
+    "length": 1.38,
+    "height": 1.82,
+    "width": 0.9
+  },
+  "triangle_count": 1856,
+  "materials": [
+    "StagBody",
+    "StagAntler",
+    "StagMantle",
+    "StagLeg"
+  ],
+  "emissive_parts": [
+    "Antlers"
+  ],
+  "bones": [
+    "Root",
+    "Body",
+    "Neck",
+    "Head",
+    "Tail",
+    "TailTip",
+    "FrontLeftLeg",
+    "FrontLeftLowerLeg",
+    "FrontRightLeg",
+    "FrontRightLowerLeg",
+    "BackLeftLeg",
+    "BackLeftLowerLeg",
+    "BackRightLeg",
+    "BackRightLowerLeg",
+    "LeftWing",
+    "LeftWingTip",
+    "RightWing",
+    "RightWingTip"
+  ]
+}
